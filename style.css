@@ -1,0 +1,80 @@
+h1{
+    color: white;
+    font-family:'Playfair Display', serif;
+    font-size: 35px;
+}
+
+h1:hover{
+    color: #e57e85;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    width: 393px;
+}
+
+.mainContainer{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 40px;
+    width: 125%;
+    background-color: #FFBBC0;
+}
+
+.container{
+    display: grid;
+    grid-template-rows: auto auto;
+    background-color: #FFDDE2;
+    text-align: center;
+    padding: 90px;
+}
+
+.miniContainer{
+display: grid;
+    grid-template-rows: auto auto;
+    text-align: center;
+    background-color: #c6aeb2;
+    margin: 0 220px;
+    padding-bottom: 42px;
+    padding-top: 40px;
+    border-radius: 63px
+}
+
+.col2{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 19px;
+}
+.btn1{
+    margin: 30px;
+    color: black;
+    background-color: white;
+    font-family: 'Playfair Display', serif;
+    border: 1px dotted white;
+    font-size: 26px;
+    padding: 4px 38px;
+    border-radius: 27px;
+}
+
+.btn1:hover{
+    padding: 10px 50px;
+}
+
+.btn2{
+    margin: 30px;
+    color: black;
+    background-color: white;
+    font-family: 'Playfair Display', serif;
+    border: 1px dotted white;
+    font-size: 26px;
+    padding: 4px 38px;
+    border-radius: 27px;
+}
+
+.btn2:hover {
+    margin-left: 300px;
+}
